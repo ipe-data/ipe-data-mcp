@@ -1,5 +1,7 @@
 # Ipê Data — MCP server for Brazilian listed companies (B3)
 
+[![mcptry](https://mcptry.com/badge/ai.com.ipe/ipe-data)](https://mcptry.com/servers/ai.com.ipe/ipe-data)
+
 **Ipê Data** connects AI assistants to sourced data on companies listed on the Brazilian stock exchange (B3), built from public filings. It is a hosted, read-only remote MCP server — nothing to install.
 
 ```
